@@ -26,11 +26,11 @@ Un streamer tiene un nickname, una descripción y una lista de redes sociales. C
 > # Relaciones
 * Plataforma es agregación de Aplicación
 * Plataforma y empresa son una asociacion
-* Canal es composicion de Plataforma
-* Streamer es composición de Canal y de Stream
+* Canal es composicion de Plataforma 
+* Streamer es agregación de Canal y Stream
 * Streamer es herencia de Persona
 * Categoria es agregación de Canal
 * Actividad es herencia de Categoria
-* Persona es composición de Stream
+* Persona es asociación de Stream
 * Audiencia es herencia de Persona
 * Red Social es agregación de Streamer
