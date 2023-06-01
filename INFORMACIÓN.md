@@ -23,6 +23,8 @@ Un streamer tiene un nickname, una descripción y una lista de redes sociales. C
 * Audiencia: De atributo si es seguidor o no.
 * Red social:Los atributos son nombre(de la red social),username (del streamer) y link de su pagina y el poder añadir una nueva red social,
 
+***
+
 > # Relaciones
 * Plataforma es agregación de Aplicación
 * Plataforma y empresa son una asociacion
@@ -34,3 +36,4 @@ Un streamer tiene un nickname, una descripción y una lista de redes sociales. C
 * Persona es asociación de Stream
 * Audiencia es herencia de Persona
 * Red Social es agregación de Streamer
+***
